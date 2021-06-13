@@ -15,7 +15,7 @@ This library also does not include any encoder, PID, or other more advanced feat
 ## Constructor
 `MotorController(int pin, int channel, int frequency = DEFAULT_PWM_FREQUENCY, int resolution = DEFAULT_PWM_RES)`
 
-Creates a new MotorController object using the specified arguments.  The pin is the pin number on the ESP32 to be used as the signal pin, and can be any GPIO pin that support PWM.  The channel is the PWM channel number to be used.  According to the ESP32 Technical Reference Manual, the ESP32 has 16 individual PWM channels, so you theoretically should be able to control 16 motors/servos simultaneously.  The frequency is the frequency of the PWM signal that will be sent to the controller, which defaults to 167 Hz (one cycle every 6 ms).  This default should be fine for most controllers, but you can change it if necessary.  The final field, resolution, specifies what resolution to use for the timing.  The ESP32 supports anything from 1 bit to 16 bit timing, but 8 and 16 are the two most common options.  The default for motors is 8 bit, as that is the resolution of the analog sticks on the PS3 controllers, so it makes for an easier translation.
+Creates a new `MotorController` object using the specified arguments.  The pin is the pin number on the ESP32 to be used as the signal pin, and can be any GPIO pin that support PWM.  The channel is the PWM channel number to be used.  According to the ESP32 Technical Reference Manual, the ESP32 has 16 individual PWM channels, so you theoretically should be able to control 16 motors/servos simultaneously.  The frequency is the frequency of the PWM signal that will be sent to the controller, which defaults to 167 Hz (one cycle every 6 ms).  This default should be fine for most controllers, but you can change it if necessary.  The final field, resolution, specifies what resolution to use for the timing.  The ESP32 supports anything from 1 bit to 16 bit timing, but 8 and 16 are the two most common options.  The default for motors is 8 bit, as that is the resolution of the analog sticks on the PS3 controllers, so it makes for an easier translation.
 
 ## Methods
 `void begin()`
@@ -32,7 +32,7 @@ Sets the motor controller output to `power`.  The limits on `power` depend on wh
 
 `void setInverted(bool inverted)`
 
-Sets the motor controllers inversion state to `inverted`.  Note that this inversion state is only in this software, if your motor controller's firmware supports inversion, this will not modify it, it will simply invert the output that the ESP32 sends to the controller, which may invert it again depending on the setting.
+Sets the motor controller's inversion state to `inverted`.  Note that this inversion state is only in this software, if your motor controller's firmware supports inversion, this will not modify it, it will simply invert the output that the ESP32 sends to the controller, which may invert it again depending on the setting.
 
 
 # Other resources
