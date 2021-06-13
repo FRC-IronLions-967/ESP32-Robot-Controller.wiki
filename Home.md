@@ -1,0 +1,2 @@
+# Welcome to the ESP32-Robot-Controller wiki!
+This wiki will hopefully give you some insight into using the basic functions of the ESP32 as a robot controller for FRC.  It will provide some examples and basic usages of the different classes provided in the library.  Please note that the library is provided as-is, and that Team 967 is not responsible for any injuries, damages, or any other consequences of using this code.
