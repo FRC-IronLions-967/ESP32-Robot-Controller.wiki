@@ -5,6 +5,9 @@ From a functional perspective, the only difference between the `PWMServo` class 
 ## Header
 `<PWMServo.h>`
 
+## Namespace
+`namespace team967`
+
 ## Constructor
 `PWMServo(int pin, int channel, int frequency = DEFAULT_PWM_FREQUENCY, int resolution = DEFAULT_PWM_RES)`
 
