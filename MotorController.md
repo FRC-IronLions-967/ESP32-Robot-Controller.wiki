@@ -12,6 +12,9 @@ This library also does not include any encoder, PID, or other more advanced feat
 ## Header
 `<MotorController.h>`
 
+## Namespace
+`namespace team967`
+
 ## Constructor
 `MotorController(int pin, int channel, int frequency = DEFAULT_PWM_FREQUENCY, int resolution = DEFAULT_PWM_RES)`
 
