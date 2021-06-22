@@ -5,6 +5,9 @@ This class provides the ability to interface with a PlayStation 3 controller ove
 ## Header
 `<GameController.h>`
 
+## Namespace
+`namespace team967`
+
 ## Constructor
 `GameController(char *mac)`
 
